@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Light System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>4-Way Traffic Light Control System</h1>
+
+        <div class="control-panel">
+            <h2>Signal Timing Controls</h2>
+            <div class="timing-controls">
+                <div class="control-group">
+                    <label for="green-time">Green Time (seconds):</label>
+                    <input type="number" id="green-time" min="5" max="60" value="20">
+                </div>
+                <div class="control-group">
+                    <label for="yellow-time">Yellow Time (seconds):</label>
+                    <input type="number" id="yellow-time" min="2" max="10" value="5">
+                </div>
+                <div class="control-group">
+                    <label for="red-time">Red Time (seconds):</label>
+                    <input type="number" id="red-time" min="5" max="60" value="25">
+                </div>
+                <button id="apply-timing">Apply Timing</button>
+            </div>
+
+            <div class="current-timers">
+                <h3>Current Signal Timers</h3>
+                <div class="timer-display">
+                    <div class="direction-timer">
+                        <span>North:</span>
+                        <span id="north-timer">0</span>
+                    </div>
+                    <div class="direction-timer">
+                        <span>East:</span>
+                        <span id="east-timer">0</span>
+                    </div>
+                    <div class="direction-timer">
+                        <span>South:</span>
+                        <span id="south-timer">0</span>
+                    </div>
+                    <div class="direction-timer">
+                        <span>West:</span>
+                        <span id="west-timer">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="intersection-container">
+            <div class="road horizontal-road"></div>
+            <div class="road vertical-road"></div>
+
+            <!-- North Traffic Light -->
+            <div class="traffic-light north-light">
+                <div class="light red" id="north-red"></div>
+                <div class="light yellow" id="north-yellow"></div>
+                <div class="light green" id="north-green"></div>
+            </div>
+
+            <!-- East Traffic Light -->
+            <div class="traffic-light east-light">
+                <div class="light red" id="east-red"></div>
+                <div class="light yellow" id="east-yellow"></div>
+                <div class="light green" id="east-green"></div>
+            </div>
+
+            <!-- South Traffic Light -->
+            <div class="traffic-light south-light">
+                <div class="light red" id="south-red"></div>
+                <div class="light yellow" id="south-yellow"></div>
+                <div class="light green" id="south-green"></div>
+            </div>
+
+            <!-- West Traffic Light -->
+            <div class="traffic-light west-light">
+                <div class="light red" id="west-red"></div>
+                <div class="light yellow" id="west-yellow"></div>
+                <div class="light green" id="west-green"></div>
+            </div>
+
+            <!-- Vehicles -->
+            <div class="vehicle north-vehicle" id="north-car"></div>
+            <div class="vehicle east-vehicle" id="east-car"></div>
+            <div class="vehicle south-vehicle" id="south-car"></div>
+            <div class="vehicle west-vehicle" id="west-car"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

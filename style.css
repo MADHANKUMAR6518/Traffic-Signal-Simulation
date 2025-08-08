@@ -1,0 +1,219 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f5f5f5;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2, h3 {
+    color: #333;
+}
+
+.control-panel {
+    background-color: #eee;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.timing-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.control-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.control-group label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.control-group input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    align-self: flex-end;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.current-timers {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.timer-display {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.direction-timer {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    background-color: #f9f9f9;
+    border-radius: 4px;
+}
+
+.intersection-container {
+    position: relative;
+    width: 600px;
+    height: 400px;
+    margin: 0 auto;
+    background-color: #333;
+}
+
+.road {
+    position: absolute;
+    background-color: #555;
+}
+
+.horizontal-road {
+    width: 100%;
+    height: 80px;
+    top: 160px;
+}
+
+.vertical-road {
+    width: 80px;
+    height: 100%;
+    left: 260px;
+}
+
+.traffic-light {
+    position: absolute;
+    width: 40px;
+    height: 120px;
+    background-color: #222;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding: 5px 0;
+}
+
+.north-light {
+    top: 20px;
+    left: 280px;
+}
+
+.east-light {
+    top: 135px;
+    right: 60px;
+    transform: rotate(90deg);
+}
+
+.south-light {
+    bottom: 20px;
+    left: 280px;
+    transform: rotate(180deg);
+}
+
+.west-light {
+    top: 135px;
+    left: 60px;
+    transform: rotate(270deg);
+}
+
+.light {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #444;
+}
+
+.red.active {
+    background-color: red;
+    box-shadow: 0 0 10px red;
+}
+
+.yellow.active {
+    background-color: yellow;
+    box-shadow: 0 0 10px yellow;
+}
+
+.green.active {
+    background-color: #0f0;
+    box-shadow: 0 0 10px #0f0;
+}
+
+.vehicle {
+    position: absolute;
+    width: 30px;
+    height: 50px;
+    background-color: blue;
+    border-radius: 5px;
+    transition: all 1s linear;
+}
+
+.north-vehicle {
+    top: -50px;
+    left: 285px;
+}
+
+.east-vehicle {
+    top: 175px;
+    right: -30px;
+    transform: rotate(90deg);
+}
+
+.south-vehicle {
+    bottom: -50px;
+    left: 285px;
+    transform: rotate(180deg);
+}
+
+.west-vehicle {
+    top: 175px;
+    left: -30px;
+    transform: rotate(270deg);
+}
+
+.vehicle.moving {
+    background-color: lime;
+}
+
+.north-vehicle.moving {
+    top: 400px;
+}
+
+.east-vehicle.moving {
+    right: 600px;
+}
+
+.south-vehicle.moving {
+    bottom: 400px;
+}
+
+.west-vehicle.moving {
+    left: 600px;
+}
